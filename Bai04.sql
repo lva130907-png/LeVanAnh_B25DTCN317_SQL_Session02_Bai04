@@ -1,0 +1,10 @@
+CREATE DATABASE session02_bai04;
+USE session02_bai04;
+
+CREATE TABLE USERS (
+	id_users VARCHAR(5) PRIMARY KEY,
+    phone INT
+);
+
+ALTER TABLE USERS
+MODIFY phone VARCHAR(15)
